@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**harshavardhan-lst/harshavardhan-lst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="banner.svg" alt="Sai Harshavardhan Duvvapu | Backend, applied AI, and developer tooling" width="900">
 
-Here are some ideas to get you started:
+**B.Tech CSE (AI & ML) · VNR VJIET · Class of 2027**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://linkedin.com/in/sai-harshavardhan-duvvapu-752350293) &nbsp;·&nbsp; [All repositories](https://github.com/harshavardhan-lst?tab=repositories)
+
+</div>
+
+## Selected work
+
+| Project | What it does |
+| :--- | :--- |
+| [**Multi-Agent Audit Evidence Assistant**](https://github.com/harshavardhan-lst/Multiagent-Audit-Evidence-system) · Team capstone | Checks transaction evidence across documents and produces a report with citations. Search, rule-based verification, and reporting are separate steps. |
+| [**TaskPulse**](https://github.com/harshavardhan-lst/taskpulse) · Full-stack application | Turns habit tracking into a quiz-and-reward workflow with React and FastAPI. The backend has fallback quiz questions when Gemini is unavailable. |
+
+## Tools I build with
+
+- **Backend:** Python, FastAPI, Node.js, Express, SQL
+- **Frontend:** JavaScript, React, Tailwind CSS
+- **Applied AI:** LLM integrations, agent workflows, evaluation
