@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="254" viewBox="0 0 900 254" role="img" aria-labelledby="title desc">
+<title id="title">Sai Harshavardhan Duvvapu</title><desc id="desc">Backend, applied AI, and developer tooling.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14243b"/><stop offset="1" stop-color="#0a1120"/></linearGradient><linearGradient id="accent"><stop stop-color="#63e6be"/><stop offset="1" stop-color="#7aa8ff"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="252" rx="24" fill="url(#bg)" stroke="#33445a" stroke-width="2"/>
+<path d="M754 40h90v60m-57-33h57m-39 0v68h-35m74-35v57h-39" fill="none" stroke="#405f79" stroke-width="1.5"/><circle cx="754" cy="40" r="4" fill="#63e6be"/><circle cx="770" cy="135" r="4" fill="#7aa8ff"/>
+<text x="44" y="69" fill="#83ead0" font-family="monospace" font-size="14" letter-spacing="2.5">&gt; ENGINEERING PORTFOLIO</text><text x="44" y="137" fill="#f3f7ff" font-family="Arial, sans-serif" font-weight="700" font-size="42">Sai Harshavardhan Duvvapu</text><text x="45" y="183" fill="#b9c9de" font-family="Arial, sans-serif" font-size="22">Backend · Applied AI · Developer tooling</text><rect x="45" y="209" width="112" height="4" rx="2" fill="url(#accent)"/></svg>
